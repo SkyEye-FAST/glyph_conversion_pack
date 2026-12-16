@@ -6527,7 +6527,7 @@
   "narrator.position.slot": "%2$s 个中的第 %1$s 个",
   "narrator.position.tab": "已选择第 %s 个页签，共 %s 个",
   "narrator.position.tab.index": "%2$s 个页签中的第 %1$s 个",
-  "narrator.position.tab.named": "已选择%1$s的 %2$s",
+  "narrator.position.tab.named": "已选择 %1$s 的 %2$s",
   "narrator.ready_to_play": "准备就绪",
   "narrator.screen.title": "标题画面",
   "narrator.screen.usage": "使用滑鼠游标或是 Tab 键选择元素",
